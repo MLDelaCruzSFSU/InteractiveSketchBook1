@@ -27,6 +27,10 @@ h1 {
     font-family: "Oswald", sans-serif;
 }
 
+h3 {
+    font-size: 1.32em;
+}
+
 
 /* Css is how we add all things style, below there are two simple styles added
 go ahead and play with these, can you get the colors to change? What do you notice?
