@@ -125,4 +125,8 @@ footer p{
         display: block;
         text-align: center;
     }
+
+    footer p{
+        font-size: .6em;
+    }
 }
